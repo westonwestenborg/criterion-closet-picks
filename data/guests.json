@@ -7994,5 +7994,27 @@
         "youtube_timestamp_url": "https://www.youtube.com/watch?v=HEZN5dmG8L0&t=0"
       }
     ]
+  },
+  {
+    "name": "Amy Poehler",
+    "slug": "amy-poehler",
+    "profession": "actor",
+    "photo_url": "https://image.tmdb.org/t/p/w185/rwmvRonpluV6dCPiQissYrchvSD.jpg",
+    "youtube_video_id": "KbW61Bk5sk4",
+    "youtube_video_url": "https://www.youtube.com/watch?v=KbW61Bk5sk4",
+    "vimeo_video_id": null,
+    "episode_date": "2026-11-27",
+    "letterboxd_list_url": null,
+    "criterion_page_url": "https://www.criterion.com/shop/collection/1037-amy-poehler-s-closet-picks",
+    "pick_count": 13,
+    "threads_handle": "amypoehler",
+    "remarks": [
+      {
+        "visit_index": 1,
+        "start_timestamp": 0,
+        "text": "I’m Amy Poehler, I’m in the Criterion Closet, and I’m very honored to be among these films and the blood, sweat, and tears that went into making them.",
+        "youtube_timestamp_url": "https://www.youtube.com/watch?v=KbW61Bk5sk4&t=0"
+      }
+    ]
   }
 ]
