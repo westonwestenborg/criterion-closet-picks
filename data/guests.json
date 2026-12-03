@@ -8018,5 +8018,28 @@
         "youtube_timestamp_url": "https://www.youtube.com/watch?v=KbW61Bk5sk4&t=0"
       }
     ]
+  },
+  {
+    "name": "Isabella Rossellini",
+    "slug": "isabella-rossellini",
+    "profession": "actor",
+    "photo_url": "https://image.tmdb.org/t/p/w185/z0zojT6nwDxi35HMcXlVpBfuBAU.jpg",
+    "youtube_video_id": "4Qflm2Tmvv0",
+    "youtube_video_url": "https://www.youtube.com/watch?v=4Qflm2Tmvv0",
+    "vimeo_video_id": null,
+    "episode_date": "2026-12-02",
+    "letterboxd_list_url": null,
+    "criterion_page_url": "https://www.criterion.com/shop/collection/1038-isabella-rossellini-s-closet-picks",
+    "pick_count": 7,
+    "x_handle": "IsaRossellini",
+    "threads_handle": "isabellarossellini",
+    "remarks": [
+      {
+        "visit_index": 1,
+        "start_timestamp": 0,
+        "text": "My name is Isabella Rossellini, and I’m mostly an actress, but I’m also the daughter of Roberto Rossellini and Ingrid Bergman, so I’m checking, making sure their films are here.",
+        "youtube_timestamp_url": "https://www.youtube.com/watch?v=4Qflm2Tmvv0&t=0"
+      }
+    ]
   }
 ]
