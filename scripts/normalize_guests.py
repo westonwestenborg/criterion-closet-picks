@@ -177,6 +177,7 @@ KNOWN_VIDEO_IDS = {
     "caleb-deschanel": {"youtube_video_id": "HvI220WUu7M"},
     "pedro-almodovar": {"youtube_video_id": "HEZN5dmG8L0"},
     "amy-poehler": {"youtube_video_id": "KbW61Bk5sk4"},
+    "isabella-rossellini": {"youtube_video_id": "4Qflm2Tmvv0"},
 }
 
 # Known Criterion page URLs for guests missing them
@@ -220,7 +221,7 @@ KNOWN_CRITERION_URLS = {
     "joel-potrykus": "https://www.criterion.com/shop/collection/806-joel-potrykus-s-closet-picks",
     "coralie-fargeat": None,  # Unknown
     "halle-berry": "https://www.criterion.com/shop/collection/931-halle-berry-s-closet-picks",
-    "isabella-rossellini": None,  # Unknown
+    "isabella-rossellini": "https://www.criterion.com/shop/collection/1038-isabella-rossellini-s-closet-picks",
     "pablo-larran": "https://www.criterion.com/shop/collection/766-pablo-larrain-s-closet-picks",
     "pauline-chalamet": "https://www.criterion.com/shop/collection/536-pauline-chalamets-closet-picks",
     "india-donaldson-and-lily-collias": None,  # Unknown
