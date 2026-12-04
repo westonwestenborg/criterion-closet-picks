@@ -8041,5 +8041,18 @@
         "youtube_timestamp_url": "https://www.youtube.com/watch?v=4Qflm2Tmvv0&t=0"
       }
     ]
+  },
+  {
+    "name": "Lee Chang-dong",
+    "slug": "lee-chang-dong",
+    "profession": "director",
+    "photo_url": "https://image.tmdb.org/t/p/w185/shmg8UqN0hxGR84ZQuSwczkkhZE.jpg",
+    "youtube_video_id": "2cIkJzjtmpE",
+    "youtube_video_url": "https://www.youtube.com/watch?v=2cIkJzjtmpE",
+    "vimeo_video_id": null,
+    "episode_date": "2026-12-04",
+    "letterboxd_list_url": null,
+    "criterion_page_url": "https://www.criterion.com/shop/collection/1034-lee-chang-dong-s-closet-picks",
+    "pick_count": 6
   }
 ]
